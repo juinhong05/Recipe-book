@@ -102,7 +102,7 @@ test('equipment follows the actual method rather than keyword matches',()=>{
 test('batch ingredient quantities are explicitly separated from per-serving nutrition',()=>{
  assert.ok(recipes.every(r=>r.sourceQuantities&&r.ingredients.every(i=>i[1]===null)));
  const ui=readFileSync(new URL('../dist/app.js',import.meta.url),'utf8');
- assert.ok(ui.includes('Ingredient quantities below are for the whole recipe.'));
+ assert.ok(ui.includes('Ingredient quantities are for the whole recipe.'));
  assert.ok(ui.includes("Makes ${r.servings} ${r.servings===1?'serving':'servings'}"));
 });
 

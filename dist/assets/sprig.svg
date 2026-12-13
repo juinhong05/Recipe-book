@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 118" fill="none" stroke="#303c25" stroke-linecap="round">
+<defs>
+ <g id="leaf">
+  <path fill="#dae0c5" fill-opacity=".5" d="M0 0Q-10-6-11-15L-7-13Q-14-23-11-28L-7-24Q-11-32-7-38L-4-34Q-3-43 0-46Q5-39 4-34L8-37Q11-32 7-24L12-27Q13-21 8-14L12-16Q10-6 0 0Z"/>
+  <path stroke-width="1.25" d="M0 1Q-2-12 0-42"/>
+  <path stroke-width=".8" d="M0-3L-8-12M0-6L-8-16M0-10L-9-22M0-14L-10-26M0-18L-6-28M0-23L-7-34M0-28L-4-36M0-2L8-11M0-5L10-15M0-9L9-21M0-12L11-25M0-17L7-28M0-20L8-34M0-26L5-36M0-31L2-39"/>
+ </g>
+ <g id="clump"><use href="#leaf" transform="rotate(-42) scale(.72)"/><use href="#leaf" transform="rotate(39) scale(.71)"/><use href="#leaf" transform="scale(.83)"/></g>
+</defs>
+<g stroke-width="1.6"><path d="M10 113Q37 78 76 54Q92 43 111 21M11 115Q36 82 76 56Q100 38 111 22"/><path d="M47 79Q58 62 49 38M62 65Q83 60 103 66M30 96Q34 81 21 74M41 85Q59 77 69 88M81 50Q87 39 77 25"/></g>
+<use href="#clump" transform="translate(96 36) rotate(42) scale(1.07)"/>
+<use href="#clump" transform="translate(52 51) rotate(-19) scale(.94)"/>
+<use href="#clump" transform="translate(97 64) rotate(101) scale(.97)"/>
+<use href="#clump" transform="translate(64 84) rotate(116) scale(.82)"/>
+<use href="#clump" transform="translate(26 78) rotate(-34) scale(.73)"/>
+<use href="#leaf" transform="translate(81 36) rotate(-10) scale(.68)"/>
+</svg>

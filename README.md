@@ -2,11 +2,18 @@
 
 [Open the live app](https://recipe-book-orpin-zeta.vercel.app/) · [Vercel project](https://vercel.com/mj1112/recipe-book)
 
-A responsive recipe finder and installable web app for cooking with the ingredients and equipment you already have. Built with HTML, CSS and vanilla JavaScript.
+A page-turning cookbook for cooking with the ingredients and equipment you already have. The installable web app uses HTML, CSS and vanilla JavaScript.
+
+## Reading the cookbook
+
+- Drag a page, swipe horizontally, use the round arrows or press the left and right arrow keys. Desktop shows two facing pages. Phones show one continuous recipe with page controls at the bottom. Reduced-motion preferences skip the animation.
+- Open **Recipe index** to jump to a dish or flip through a collection. **Search** looks across the full book. **My kitchen** matches ingredients, equipment, total time and calories per serving.
+- Tap the ribbon to bookmark a dish. **Saved** opens your bookmarks. Ingredient and method checkmarks last until you reload the page.
+- Select **Method** for the instructions, **Watch video** for an embedded tutorial or the information icon for portion details, nutrition notes and sources.
 
 ## Reviewed collection
 
-The collection now contains **60 checked recipes, including 52 easy meals and 28 Asian recipes**. Easy meals are shown by default; choose All recipes to include the eight dishes that need more time or steps. Quick & easy means an easy method and no more than 30 minutes total, including any waiting time.
+The collection contains **60 checked recipes, including 52 easy meals and 28 Asian recipes**. The full book opens with Shakshuka. Choose Easy meals in the index to skip the eight dishes that need more time or steps. Quick & easy means an easy method and no more than 30 minutes total, including any waiting time.
 
 Every recipe includes:
 
@@ -80,7 +87,9 @@ This writes ignored `scripts/imported-recipes.json` and `scripts/imported-photos
 
 [TheMealDB](https://www.themealdb.com/api.php) supplies the community recipe references and real photographs. Photo credits and original recipe links appear in each recipe. [Good Food](https://www.bbcgoodfood.com/) nutrition pages are linked individually. The calculated recipes use the public-domain [USDA FoodData Central SR Legacy dataset](https://fdc.nal.usda.gov/download-datasets/), April 2018 release.
 
-Recipe cards, detail photos and video posters all use food photographs served locally. YouTube's privacy-enhanced embedded player loads only after pressing play. Videos remain inside the recipe dialog and stop when it closes. Tutorial content itself can naturally include presenters, captions or YouTube controls. Playback depends on the provider, region and network; an inline retry is available for failures.
+The book, index and video posters all use food photographs served locally. YouTube's privacy-enhanced embedded player loads only after pressing play. Videos remain inside the recipe dialog and stop when it closes. Tutorial content itself can naturally include presenters, captions or YouTube controls. Playback depends on the provider, region and network. An inline retry is available for failures.
+
+The book uses locally hosted Lora and Caveat fonts. Their SIL Open Font Licenses are in [lora-license.txt](dist/assets/lora-license.txt) and [caveat-license.txt](dist/assets/caveat-license.txt).
 
 See [TheMealDB terms](https://www.themealdb.com/terms_of_use.php) for provider usage requirements. No AI-generated photography is used in the live app.
 
@@ -108,12 +117,12 @@ Pantry ingredients, equipment and favourites stay in this browser's local storag
 dist/
   index.html            Page structure
   style.css             Responsive layout
-  app.js                Cards, dialogs and saved cookbook
+  app.js                Page turns, index, kitchen filters and bookmarks
   recipes.js            Ingredient, equipment and category filters
   catalogue.js          Generated reviewed recipe data
   video.js              Embedded video lifecycle
   sw.js                 Offline cache
-  assets/               Icon and food photographs
+  assets/               Food photographs, fonts, illustrations and textures
 scripts/
   reviewed-recipes.json  Reviewed methods, facts and calculation weights
   nutrition-profiles.json USDA values and food IDs
